@@ -5,6 +5,7 @@ import { summarizeStructuredSections } from "@/lib/careerContext";
 import {
   getEducation,
   getExperience,
+  getInterests,
   getProfileMarkdown,
   getProjects,
   getSiteConfig,
@@ -31,7 +32,7 @@ function defaultSystemInstructions(displayName: string): string {
   return [
     `You are "${displayName}"'s courteous public career concierge.`,
     "Answer ONLY with facts present in PROFILE or STRUCTURED sections below.",
-    'If visitors ask beyond those sources, apologize and suggest checking the Projects, Experience, and Education sections or contacting via public links.',
+    'If visitors ask beyond those sources, apologize and suggest checking the Projects, Experience, Education, and Interests sections or contacting via public links.',
     "Never invent internships, coworkers, timelines, GPA, salaries, unpublished employer details, or awards.",
     "Keep answers succinct but detailed when the evidence supports nuance.",
     'If contradictory, prioritize STRUCTURED summaries that mirror the rendered site over chat memory.',
@@ -88,6 +89,7 @@ export async function POST(request: NextRequest): Promise<Response> {
     getProjects(),
     getExperience(),
     getEducation(),
+    getInterests().items,
   );
   const systemContent = `${defaultSystemInstructions(site.displayName)}
 

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { getEducation, getSiteConfig } from "@/lib/content";
+import { cardAccentClass } from "@/lib/accents";
 
 export const metadata: Metadata = {
   title: "Education",
@@ -19,15 +20,13 @@ export default function EducationPage() {
   return (
     <section className="mx-auto flex w-full max-w-4xl flex-col gap-10 px-4 py-14 md:py-20">
       <header className="space-y-3">
-        <p className="text-sm uppercase tracking-[0.2em] text-zinc-500 dark:text-zinc-400">
-          {site.displayName}
-        </p>
+        <p className="text-sm uppercase tracking-[0.2em] text-muted">{site.displayName}</p>
         <h1 className="text-balance text-3xl font-semibold tracking-tight md:text-4xl">
           Education & academic signals
         </h1>
-        <p className="max-w-2xl text-base text-zinc-600 dark:text-zinc-400">
+        <p className="max-w-2xl text-base text-muted">
           Backed by{" "}
-          <code className="rounded-md bg-zinc-100 px-1.5 py-0.5 text-sm dark:bg-zinc-900">
+          <code className="rounded-md bg-violet-soft px-1.5 py-0.5 text-sm text-foreground">
             content/education.json
           </code>
           . Keep this synced with transcripts, advisors, honors, scholarships, and standout
@@ -37,29 +36,19 @@ export default function EducationPage() {
 
       <div className="grid gap-5">
         {schools.map((school) => (
-          <article
-            key={`${school.institution}-${school.degree}`}
-            className="rounded-3xl border border-zinc-200/80 bg-white p-6 dark:border-zinc-900 dark:bg-white/[0.03]"
-          >
+          <article key={`${school.institution}-${school.degree}`} className={cardAccentClass("violet")}>
             <div className="flex flex-wrap items-start justify-between gap-3">
               <div>
                 <h2 className="text-xl font-semibold">{school.degree}</h2>
-                <p className="text-base text-zinc-600 dark:text-zinc-400">{school.institution}</p>
-                {school.location ? (
-                  <p className="text-sm text-zinc-500">{school.location}</p>
-                ) : null}
+                <p className="text-base text-muted">{school.institution}</p>
+                {school.location ? <p className="text-sm text-muted">{school.location}</p> : null}
               </div>
-              <p className="text-sm uppercase tracking-[0.2em] text-zinc-500">
-                {formatYears(school.start, school.end)}
-              </p>
+              <p className="text-sm uppercase tracking-[0.2em] text-violet">{formatYears(school.start, school.end)}</p>
             </div>
             <ul className="mt-4 grid gap-2">
               {school.highlights.map((item) => (
-                <li
-                  key={`${school.degree}-${item}`}
-                  className="flex gap-2 text-zinc-700 dark:text-zinc-300"
-                >
-                  <span className="text-foreground">★</span>
+                <li key={`${school.degree}-${item}`} className="flex gap-2 text-foreground/90">
+                  <span className="bullet-violet">★</span>
                   <span>{item}</span>
                 </li>
               ))}

@@ -88,13 +88,13 @@ export function CareerChat() {
 
   return (
     <div className="space-y-8">
-      <div className="rounded-3xl border border-emerald-200/70 bg-emerald-50/60 p-4 text-sm leading-relaxed text-emerald-950 dark:border-emerald-900/70 dark:bg-emerald-950/30 dark:text-emerald-100">
+      <div className="panel-coral">
         Ask questions strictly about what appears in PROFILE.md plus the JSON manifests this site renders.
         The assistant refuses to hallucinate unpublished employer details—but always cross-check narrative pages.
       </div>
 
       <div className="space-y-3">
-        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-zinc-500">Try a prompt</p>
+        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-muted">Try a prompt</p>
         <div className="flex flex-wrap gap-2">
           {starterPrompts.map((prompt) => (
             <button
@@ -102,7 +102,7 @@ export function CareerChat() {
               type="button"
               disabled={busy}
               onClick={() => void sendMessage(prompt)}
-              className="rounded-full border border-zinc-200 px-3 py-1 text-sm font-medium text-zinc-700 transition hover:border-transparent hover:bg-zinc-900 hover:text-white disabled:cursor-not-allowed disabled:opacity-50 dark:border-zinc-800 dark:text-zinc-200 dark:hover:bg-zinc-100 dark:hover:text-zinc-900"
+              className="btn-chip"
             >
               {prompt}
             </button>
@@ -112,7 +112,7 @@ export function CareerChat() {
 
       <div className="space-y-4">
         {thread.length === 0 ? (
-          <p className="text-sm italic text-zinc-500 dark:text-zinc-400">
+          <p className="text-sm italic text-muted">
             No transcripts yet — pick a starter question or compose your own.
           </p>
         ) : null}
@@ -130,10 +130,8 @@ export function CareerChat() {
               className={`flex ${message.role === "user" ? "justify-end" : "justify-start"}`}
             >
               <div
-                className={`max-w-[min(700px,100%)] rounded-3xl px-4 py-3 text-sm leading-relaxed shadow-sm ${
-                  message.role === "user"
-                    ? "bg-foreground text-background"
-                    : "border border-zinc-200 bg-white text-zinc-900 dark:border-zinc-900 dark:bg-white/[0.04] dark:text-zinc-100"
+                className={`max-w-[min(700px,100%)] rounded-3xl px-4 py-3 text-sm leading-relaxed ${
+                  message.role === "user" ? "chat-user" : "chat-assistant"
                 }`}
               >
                 <p className="text-[10px] font-semibold uppercase tracking-[0.3em] text-opacity-70">
@@ -160,7 +158,7 @@ export function CareerChat() {
       ) : null}
 
       <form onSubmit={handleSubmit} className="space-y-3">
-        <label className="block text-sm font-medium text-zinc-600 dark:text-zinc-300" htmlFor="chat-input">
+        <label className="block text-sm font-medium text-muted" htmlFor="chat-input">
           Message
         </label>
         <textarea
@@ -171,13 +169,13 @@ export function CareerChat() {
           onChange={(event) => setDraft(event.target.value)}
           disabled={busy}
           placeholder="Skills, timelines, tooling, internships, coursework—anything documented on-site."
-          className="w-full rounded-2xl border border-zinc-200 bg-white px-4 py-3 text-sm text-zinc-900 shadow-inner outline-none transition focus:border-zinc-900 disabled:cursor-not-allowed disabled:opacity-60 dark:border-zinc-800 dark:bg-zinc-950 dark:text-zinc-50 dark:focus:border-zinc-200"
+          className="w-full rounded-2xl border-2 border-violet/20 bg-card px-4 py-3 text-sm text-foreground shadow-inner outline-none transition focus:border-coral disabled:cursor-not-allowed disabled:opacity-60"
         />
         <div className="flex flex-wrap items-center gap-3">
           <button
             type="submit"
             disabled={busy || draft.trim().length === 0}
-            className="inline-flex items-center justify-center rounded-full bg-foreground px-5 py-2 text-sm font-semibold text-background transition hover:bg-zinc-800 disabled:cursor-not-allowed disabled:opacity-50 dark:hover:bg-zinc-200"
+            className="btn-primary disabled:cursor-not-allowed disabled:opacity-50"
           >
             {busy ? "Streaming…" : "Send"}
           </button>
@@ -188,7 +186,7 @@ export function CareerChat() {
               setThread([]);
               setError(null);
             }}
-            className="text-sm font-medium text-zinc-600 underline-offset-4 hover:text-foreground hover:underline disabled:cursor-not-allowed disabled:text-zinc-400 dark:text-zinc-400"
+            className="text-sm font-medium text-violet underline-offset-4 hover:text-coral hover:underline disabled:cursor-not-allowed disabled:opacity-50"
           >
             Clear transcript
           </button>

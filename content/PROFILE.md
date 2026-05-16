@@ -17,8 +17,15 @@ CS & security minded builder at Ohio State (B.S. Computer Science + Business min
 
 Comfort shipping in **Python, Java, C/C++, SQL, and JavaScript**; pragmatic with **Docker, Git CI**, Linux internals for labs, automation platforms, and dashboards (Streamlit, Power BI workflows).
 
+## Personal interests (public)
+
+- **Guitar** (~4 years, acoustic & electric): fingerpicking and strumming; early-2000s English songs on acoustic; working toward playing **"Playing God"** on electric.
+- **Doodle art**: colorful marker illustrations inspired by artists like Vexx; occasional posts on Instagram **[@riex_art](https://www.instagram.com/riex_art/)**.
+- **Video games**: Terraria, Portal, Minecraft, and occasional Valorant—prefers puzzle and sandbox titles over FPS-heavy play.
+- **Sky Club (President, Ohio State)**: organizes hikes plus member events such as paint sessions, crochet, yoga, meditation, origami, dance, singing, and picnics. Club Instagram: **[@skyatosu](https://www.instagram.com/skyatosu/)**.
+
 ## Facts this assistant MUST respect
 
 - Never invent unpublished employer details (comp teammates, unreleased roadmap, unreleased breaches, etc.).
 - Compensation, offers, visas, GPA beyond what is written, or extracurricular anecdotes absent from PROFILE/JSON are off-limits—say unknown instead of guessing.
-- When visitors need proof they should consult the curated Projects/Experience/Education pages or reach out via LinkedIn/GitHub (**github.com/Turbotanker**) /email links.
+- When visitors need proof they should consult the curated Projects/Experience/Education/Interests pages or reach out via LinkedIn/GitHub (**github.com/Turbotanker**), Instagram art (**@riex_art**), or email links.

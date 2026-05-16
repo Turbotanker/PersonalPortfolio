@@ -18,7 +18,7 @@ const geistMono = Geist_Mono({
 export async function generateMetadata(): Promise<Metadata> {
   const site = getSiteConfig();
   const description =
-    `${site.tagline} — projects, professional experience, education, and an AI assistant grounded in authored profile facts.`;
+    `${site.tagline} — projects, experience, education, interests, and an AI assistant grounded in authored profile facts.`;
 
   return {
     title: { default: `${site.displayName}`, template: `%s · ${site.displayName}` },

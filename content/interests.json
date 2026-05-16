@@ -1,0 +1,86 @@
+{
+  "intro": "The professional pages capture what I build; this page is the rest—music, games, marker doodles, and the campus community work that keeps me grounded off the clock.",
+  "items": [
+    {
+      "slug": "guitar",
+      "title": "Guitar · acoustic & electric",
+      "summary": "Four years in on both acoustic and electric—fingerpicking and strumming on steel-string, with electric practice aimed at tougher lead work.",
+      "tags": ["fingerpicking", "strumming", "acoustic", "electric"],
+      "highlights": [
+        "Playing for roughly four years across acoustic and electric, building comfort with fingerstyle and strummed arrangements.",
+        "On acoustic, gravitates toward older English-language songs from the early 2000s that reward careful phrasing on a steel-string.",
+        "Current electric goal: learning to play \"Playing God\"—a stretch target that keeps practice focused and fun.",
+        "Treats guitar as a creative outlet: learning parts by ear, refining dynamics, and building setlists worth replaying."
+      ]
+    },
+    {
+      "slug": "doodle-art",
+      "title": "Doodle art & illustration",
+      "summary": "Dense, colorful marker doodles inspired by artists like Vexx—packed characters, bold outlines, and playful compositions I post occasionally on Instagram.",
+      "tags": ["markers", "character design", "doodle art"],
+      "highlights": [
+        "Draws in a high-energy doodle style: thick black outlines, saturated fills, and lots of small characters crammed into a single shape.",
+        "Shares finished pieces on Instagram as @riex_art when a drawing feels ready for the feed.",
+        "Enjoys shape challenges (letters, logos, animals) and filling every inch of negative space with personality."
+      ],
+      "links": [
+        {
+          "label": "Instagram @riex_art",
+          "href": "https://www.instagram.com/riex_art/"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "/interests/art-butterfly.png",
+          "alt": "Colorful marker doodle butterfly filled with cartoon characters and symbols."
+        },
+        {
+          "src": "/interests/art-letter-r.png",
+          "alt": "Marker doodle letter R packed with monsters, icons, and bright patterns."
+        },
+        {
+          "src": "/interests/art-instagram-piece.png",
+          "alt": "Doodle art around an Instagram frame with RIEX ART and Turbotanker lettering."
+        }
+      ]
+    },
+    {
+      "slug": "video-games",
+      "title": "Video games",
+      "summary": "A mix of sandbox builders, clever puzzle design, and the occasional competitive round—puzzle and exploration titles pull me in more than pure shooters.",
+      "tags": ["puzzle", "sandbox", "co-op"],
+      "highlights": [
+        "Regular favorites include Terraria, Portal, and Minecraft—games that reward curiosity, experimentation, and problem-solving.",
+        "Also plays Valorant on occasion, but generally gravitates toward puzzle-forward experiences over FPS-heavy sessions.",
+        "Enjoys games that double as creative outlets: building worlds, routing through mechanics, and sharing progress with friends."
+      ]
+    },
+    {
+      "slug": "sky-club",
+      "title": "Sky Club · President",
+      "summary": "Leading Ohio State's Sky Club means planning outings and creative gatherings that help members unwind, connect, and try something new together.",
+      "tags": ["leadership", "outdoors", "wellness", "creative workshops"],
+      "highlights": [
+        "Organizes club hikes and outdoor trips—handling logistics, routes, and turnout so members can explore trails as a group.",
+        "Hosts paint sessions, crochet circles, yoga, meditation, origami, dance, singing, and picnic-style meetups throughout the semester.",
+        "Focuses on inclusive, low-pressure events where people can show up, learn a skill, or simply enjoy time away from coursework."
+      ],
+      "links": [
+        {
+          "label": "Instagram @skyatosu",
+          "href": "https://www.instagram.com/skyatosu/"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "/interests/sky-club-yoga.png",
+          "alt": "Sky Club members posing together after a yoga and meditation session indoors."
+        },
+        {
+          "src": "/interests/sky-club-hocking-hills.png",
+          "alt": "Sky Club group photo in front of the Hocking Hills State Park lodge on a club hike."
+        }
+      ]
+    }
+  ]
+}

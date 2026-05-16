@@ -1,10 +1,11 @@
-import type { Education, Experience, Project } from "./content";
+import type { Education, Experience, Interest, Project } from "./content";
 
 /** Compact text injected into assistant system prompt beside PROFILE.md */
 export function summarizeStructuredSections(
   projects: Project[],
   experience: Experience[],
   education: Education[],
+  interests: Interest[],
   maxChars = 16_000,
 ): string {
   const lines: string[] = [];
@@ -30,6 +31,15 @@ export function summarizeStructuredSections(
     lines.push(`  ${e.start}–${e.end ?? "present"}`);
     if (e.location) lines.push(`  ${e.location}`);
     for (const h of e.highlights) lines.push(`  • ${h}`);
+  }
+
+  lines.push("", "# Interests snapshot");
+  for (const i of interests) {
+    lines.push(`- ${i.title}: ${i.summary}`);
+    for (const h of i.highlights) lines.push(`  • ${h}`);
+    if (i.links?.length) {
+      lines.push(`  Links: ${i.links.map((l) => l.href).join(", ")}`);
+    }
   }
 
   const text = lines.join("\n");

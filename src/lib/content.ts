@@ -30,6 +30,26 @@ export type Education = {
   highlights: string[];
 };
 
+export type InterestGalleryImage = {
+  src: string;
+  alt: string;
+};
+
+export type Interest = {
+  slug: string;
+  title: string;
+  summary: string;
+  tags: string[];
+  highlights: string[];
+  links?: { label: string; href: string }[];
+  gallery?: InterestGalleryImage[];
+};
+
+export type InterestsContent = {
+  intro: string;
+  items: Interest[];
+};
+
 export type SiteConfig = {
   displayName: string;
   tagline: string;
@@ -52,6 +72,10 @@ export function getExperience(): Experience[] {
 
 export function getEducation(): Education[] {
   return readJson<Education[]>("education.json");
+}
+
+export function getInterests(): InterestsContent {
+  return readJson<InterestsContent>("interests.json");
 }
 
 export function getSiteConfig(): SiteConfig {

@@ -1,25 +1,125 @@
 @import "tailwindcss";
 
 :root {
-  --background: #fafafa;
-  --foreground: #09090b;
+  --background: #fff8f3;
+  --foreground: #1c1412;
+  --muted: #6b5c55;
+  --card: #ffffff;
+  --coral: #e85d4c;
+  --coral-soft: #fde8e4;
+  --amber: #d97706;
+  --amber-soft: #fef3c7;
+  --violet: #7c3aed;
+  --violet-soft: #ede9fe;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-card: var(--card);
+  --color-coral: var(--coral);
+  --color-coral-soft: var(--coral-soft);
+  --color-amber: var(--amber);
+  --color-amber-soft: var(--amber-soft);
+  --color-violet: var(--violet);
+  --color-violet-soft: var(--violet-soft);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #09090b;
-    --foreground: #fafafa;
+    --background: #14100e;
+    --foreground: #faf5f0;
+    --muted: #a89a92;
+    --card: #1f1a17;
+    --coral: #f87171;
+    --coral-soft: #3d2220;
+    --amber: #fbbf24;
+    --amber-soft: #3d2e14;
+    --violet: #a78bfa;
+    --violet-soft: #2e2547;
   }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
+}
+
+/* Buttons */
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-full bg-coral px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:brightness-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-coral disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center rounded-full border-2 border-violet/40 bg-violet-soft/50 px-5 py-2.5 text-sm font-semibold text-foreground transition hover:border-violet hover:bg-violet-soft dark:border-violet/50 dark:hover:border-violet;
+}
+
+.btn-chip {
+  @apply rounded-full border border-amber/30 bg-amber-soft/60 px-3 py-1 text-sm font-medium text-foreground transition hover:border-amber hover:bg-amber-soft disabled:cursor-not-allowed disabled:opacity-50 dark:border-amber/40 dark:bg-amber-soft/30;
+}
+
+.btn-link {
+  @apply inline-flex rounded-full bg-coral px-4 py-1.5 text-sm font-medium text-white transition hover:brightness-110;
+}
+
+/* Accent cards */
+.card-accent {
+  @apply rounded-3xl border-2 bg-card p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md;
+}
+
+.card-accent-coral {
+  @apply border-coral/25 bg-gradient-to-br from-coral-soft/80 to-card dark:from-coral-soft/40 dark:to-card;
+}
+
+.card-accent-amber {
+  @apply border-amber/25 bg-gradient-to-br from-amber-soft/80 to-card dark:from-amber-soft/40 dark:to-card;
+}
+
+.card-accent-violet {
+  @apply border-violet/25 bg-gradient-to-br from-violet-soft/80 to-card dark:from-violet-soft/40 dark:to-card;
+}
+
+/* Timeline */
+.timeline-rail {
+  @apply relative space-y-8 border-l-2 border-dashed border-amber/50 pl-6 dark:border-amber/35;
+}
+
+.timeline-dot-coral {
+  @apply absolute -left-[calc(18px)] top-4 h-3 w-3 rounded-full bg-coral shadow-[0_0_0_4px_var(--coral-soft)];
+}
+
+.timeline-dot-amber {
+  @apply absolute -left-[calc(18px)] top-4 h-3 w-3 rounded-full bg-amber shadow-[0_0_0_4px_var(--amber-soft)];
+}
+
+.bullet-coral {
+  @apply mt-2 h-2 w-2 flex-none rounded-full bg-coral;
+}
+
+.bullet-amber {
+  @apply mt-2 h-2 w-2 flex-none rounded-full bg-amber;
+}
+
+.bullet-violet {
+  @apply text-violet;
+}
+
+/* Panels (chat / GitHub) */
+.panel-violet {
+  @apply rounded-3xl border-2 border-violet/30 bg-gradient-to-br from-violet-soft/90 to-card p-6 dark:from-violet-soft/50 dark:to-card;
+}
+
+.panel-coral {
+  @apply rounded-3xl border-2 border-coral/30 bg-gradient-to-br from-coral-soft/90 to-card p-4 text-sm leading-relaxed text-foreground dark:from-coral-soft/50 dark:to-card;
+}
+
+.chat-user {
+  @apply bg-coral text-white shadow-sm;
+}
+
+.chat-assistant {
+  @apply border border-amber/25 bg-card text-foreground shadow-sm dark:border-amber/20;
 }
