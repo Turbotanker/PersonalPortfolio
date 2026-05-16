@@ -1,0 +1,61 @@
+[
+  {
+    "organization": "e-Business Solutions Inc.",
+    "role": "Systems Security & Software Engineering Intern",
+    "location": "Columbus, OH",
+    "start": "2026-05",
+    "end": "2026-08",
+    "bullets": [
+      "Configured and customized Odoo ERP modules, including workflows, permissions, and secure backend settings.",
+      "Analyzed and updated Odoo source code to support automation, access control, and client-specific requirements.",
+      "Supported ERP demos, troubleshooting, and secure business system rollouts for prospective clients."
+    ]
+  },
+  {
+    "organization": "Trivone Content Services Pvt Ltd",
+    "role": "Software Engineering Intern",
+    "location": "Remote",
+    "start": "2025-05",
+    "end": "2025-08",
+    "bullets": [
+      "Built Power Automate workflows to extract, organize, and structure client email data into detailed Excel reports daily.",
+      "Developed and validated tag-based parsing workflows to improve extraction accuracy from semi-structured mail.",
+      "Designed reporting pipelines and interactive dashboards with Excel and Power BI for operational tracking."
+    ]
+  },
+  {
+    "organization": "The Ohio State University",
+    "role": "Teaching Assistant – Introductory Java",
+    "location": "Columbus, OH",
+    "start": "2025-01",
+    "end": "2025-05",
+    "bullets": [
+      "Diagnosed runtime, logic, and memory issues in 80+ student Java programs during labs and office hours.",
+      "Coached students on debugging recursion, writing tests, and strengthening coding practices.",
+      "Graded assignments for correctness, edge cases, and quality with actionable technical feedback."
+    ]
+  },
+  {
+    "organization": "Independent study (self-directed)",
+    "role": "Full-stack software engineering",
+    "location": "Remote",
+    "start": "2024-12",
+    "end": "2025-04",
+    "bullets": [
+      "Shipped three full-stack applications with secure authentication, role-based access control, and REST APIs.",
+      "Implemented password hashing, session management, and input validation to reduce injection risk.",
+      "Used Git, Docker, and CI pipelines for builds and deployments, serving 100+ test users across environments."
+    ]
+  },
+  {
+    "organization": "SKY@OSU – Campus Club",
+    "role": "Club President",
+    "location": "Columbus, OH",
+    "start": "2025-03",
+    "end": null,
+    "bullets": [
+      "Led campus events and four large SKY retreats, partnering across five departments and 10+ student orgs reaching 5,000+ students.",
+      "Automated event workflows with Microsoft Power Automate, boosting registration rates ~20% and driving 100+ retreat sign-ups through targeted outreach."
+    ]
+  }
+]

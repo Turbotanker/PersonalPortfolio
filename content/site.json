@@ -1,0 +1,9 @@
+{
+  "displayName": "Rijul Rastogi",
+  "tagline": "Computer science & security • full-stack & automation • OSU",
+  "contactLinks": [
+    { "label": "GitHub", "href": "https://github.com/Turbotanker" },
+    { "label": "LinkedIn", "href": "https://www.linkedin.com/in/rijul-rastogi" },
+    { "label": "Email", "href": "mailto:rijulr@gmail.com" }
+  ]
+}

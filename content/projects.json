@@ -1,0 +1,52 @@
+[
+  {
+    "slug": "web-portfolio-career-ai",
+    "title": "Personal portfolio & career assistant",
+    "summary": "This site: public engineering story plus a streamed LLM assistant grounded strictly in PROFILE and JSON—not the broader web.",
+    "tech": ["Next.js", "TypeScript", "Tailwind CSS", "OpenAI API", "Upstash (optional limits)"],
+    "links": [
+      { "label": "GitHub profile (@Turbotanker)", "href": "https://github.com/Turbotanker" },
+      {
+        "label": "Component portfolio repo",
+        "href": "https://github.com/Turbotanker/MyComponentPortfolioProject"
+      }
+    ],
+    "bullets": [
+      "Single source of truth for visible pages and the assistant’s injected context.",
+      "Server-side streaming via Route Handlers; secrets stay server-only."
+    ]
+  },
+  {
+    "slug": "malware-analysis-sandbox",
+    "title": "Malware analysis sandbox",
+    "summary": "Isolated REMnux/VirtualBox lab with syscall + network telemetry and IOC-focused reporting workflows.",
+    "tech": ["Python", "REMnux", "VirtualBox", "strace", "tcpdump", "Wireshark", "inotify", "YARA"],
+    "links": [{ "label": "Source", "href": "https://github.com/Turbotanker/Malware-Analysis-Sandbox" }],
+    "bullets": [
+      "Sandboxed workloads on REMnux + VirtualBox with automated syscall and traffic capture.",
+      "Python tooling for syscall tracing, traffic mirroring, filesystem watches, and IOC exports."
+    ]
+  },
+  {
+    "slug": "price-tracking-pipeline",
+    "title": "Python price-tracking pipeline & dashboard",
+    "summary": "Daily scraping pipeline into SQLite plus Streamlit dashboards for retailer comparisons.",
+    "tech": ["Python", "Playwright", "pandas", "SQLite", "Streamlit", "Git"],
+    "links": [{ "label": "Source", "href": "https://github.com/Turbotanker/Price-Tracker" }],
+    "bullets": [
+      "Collected 500+ price points/day with historical SQLite storage.",
+      "Streamlit UI for trend + retailer deltas—manual checks dropped roughly 80%."
+    ]
+  },
+  {
+    "slug": "java-banking-oop",
+    "title": "Java bank account management system",
+    "summary": "OOP-heavy banking simulator with deposits, withdrawals, transfers, and shared abstractions.",
+    "tech": ["Java", "OOP design patterns", "Git", "GitHub"],
+    "links": [{ "label": "Source", "href": "https://github.com/Turbotanker/Bank-Management-App" }],
+    "bullets": [
+      "Simulated 50+ ledger operations spanning savings/checking personas.",
+      "Leveraged polymorphism/inheritance to cut duplicated ledger logic (~40%)."
+    ]
+  }
+]
