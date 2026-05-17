@@ -24,13 +24,6 @@ export default function ExperiencePage() {
         <h1 className="text-balance text-3xl font-semibold tracking-tight md:text-4xl">
           Professional experience
         </h1>
-        <p className="max-w-2xl text-base text-muted">
-          Content comes from{" "}
-          <code className="rounded-md bg-amber-soft px-1.5 py-0.5 text-sm text-foreground">
-            content/experience.json
-          </code>{" "}
-          and syncs exactly with whatever the assistant is allowed to say.
-        </p>
       </header>
 
       <ol className="timeline-rail">

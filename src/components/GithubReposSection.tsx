@@ -27,10 +27,10 @@ export async function GithubReposSection(): Promise<ReactNode | null> {
     <section className="panel-violet">
       <div className="flex flex-wrap items-start justify-between gap-4">
         <div className="space-y-2">
-          <p className="text-xs uppercase tracking-[0.2em] text-violet">Live GitHub snapshot</p>
+          <p className="text-xs uppercase tracking-[0.2em] text-violet">GitHub</p>
           <h2 className="text-xl font-semibold">Recent public repositories</h2>
           <p className="max-w-xl text-sm text-muted">
-            Pulled hourly from GitHub&apos;s API for{" "}
+            More open-source work at{" "}
             <span className="font-semibold text-violet">@{username}</span>.
           </p>
         </div>
@@ -40,11 +40,7 @@ export async function GithubReposSection(): Promise<ReactNode | null> {
       </div>
 
       {repos === null ? (
-        <p className="mt-6 text-sm text-muted">
-          Could not load repos. Verify{" "}
-          <code className="rounded bg-violet-soft px-2 py-0.5 text-xs">GITHUB_USERNAME</code> matches a
-          public login.
-        </p>
+        <p className="mt-6 text-sm text-muted">Could not load repositories right now.</p>
       ) : repos.length === 0 ? (
         <p className="mt-6 text-sm text-muted">No public repos returned yet.</p>
       ) : (

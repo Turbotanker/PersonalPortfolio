@@ -22,13 +22,6 @@ export default function InterestsPage() {
           Interests & personality
         </h1>
         <p className="max-w-2xl text-base text-muted">{intro}</p>
-        <p className="max-w-2xl text-sm text-muted">
-          Editable in{" "}
-          <code className="rounded-md bg-coral-soft px-1.5 py-0.5 text-foreground">
-            content/interests.json
-          </code>
-          .
-        </p>
       </header>
 
       <ul className="grid gap-6">
@@ -37,7 +30,6 @@ export default function InterestsPage() {
           return (
             <li key={item.slug} className={cardAccentClass(accent)}>
               <div>
-                <p className="text-xs uppercase tracking-wide text-muted">{item.slug}</p>
                 <h2 className="text-2xl font-semibold">{item.title}</h2>
               </div>
               <p className="mt-4 text-base text-foreground/90">{item.summary}</p>

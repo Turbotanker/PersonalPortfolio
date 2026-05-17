@@ -1,27 +1,27 @@
 {
-  "intro": "The professional pages capture what I build; this page is the rest—music, games, marker doodles, and the campus community work that keeps me grounded off the clock.",
+  "intro": "The professional pages cover what I build; this page covers the rest - music, games, marker art, and campus community work that keeps me balanced outside of engineering.",
   "items": [
     {
       "slug": "guitar",
       "title": "Guitar · acoustic & electric",
-      "summary": "Four years in on both acoustic and electric—fingerpicking and strumming on steel-string, with electric practice aimed at tougher lead work.",
+      "summary": "I have played acoustic and electric guitar for about four years, with a focus on fingerpicking and strumming on steel-string and steady progress on more demanding lead work on electric.",
       "tags": ["fingerpicking", "strumming", "acoustic", "electric"],
       "highlights": [
-        "Playing for roughly four years across acoustic and electric, building comfort with fingerstyle and strummed arrangements.",
-        "On acoustic, gravitates toward older English-language songs from the early 2000s that reward careful phrasing on a steel-string.",
-        "Current electric goal: learning to play \"Playing God\"—a stretch target that keeps practice focused and fun.",
-        "Treats guitar as a creative outlet: learning parts by ear, refining dynamics, and building setlists worth replaying."
+        "I am comfortable on both acoustic and electric, and I have built fluency moving between fingerstyle playing and strummed arrangements.",
+        "On acoustic, I often return to older English-language songs from the early 2000s that reward careful phrasing on a steel-string.",
+        "On electric, I am currently learning \"Playing God\"—a challenging piece that keeps my practice focused and motivating.",
+        "I learn many parts by ear, work on dynamics, and put together short setlists I enjoy revisiting."
       ]
     },
     {
       "slug": "doodle-art",
       "title": "Doodle art & illustration",
-      "summary": "Dense, colorful marker doodles inspired by artists like Vexx—packed characters, bold outlines, and playful compositions I post occasionally on Instagram.",
+      "summary": "I create dense, colorful marker illustrations inspired by artists like Vexx—packed characters, bold outlines, and playful compositions. I share selected work on Instagram.",
       "tags": ["markers", "character design", "doodle art"],
       "highlights": [
-        "Draws in a high-energy doodle style: thick black outlines, saturated fills, and lots of small characters crammed into a single shape.",
-        "Shares finished pieces on Instagram as @riex_art when a drawing feels ready for the feed.",
-        "Enjoys shape challenges (letters, logos, animals) and filling every inch of negative space with personality."
+        "My work tends toward high-energy doodles with thick black outlines, saturated color, and many small characters within a single composition.",
+        "I post finished pieces on Instagram as @riex_art when they feel complete.",
+        "I enjoy shape-based prompts—letters, logos, and animals—and filling negative space with detail and character."
       ],
       "links": [
         {
@@ -47,23 +47,23 @@
     {
       "slug": "video-games",
       "title": "Video games",
-      "summary": "A mix of sandbox builders, clever puzzle design, and the occasional competitive round—puzzle and exploration titles pull me in more than pure shooters.",
+      "summary": "I enjoy a mix of sandbox builders, puzzle-driven titles, and occasional competitive play, with a stronger pull toward exploration and problem-solving than pure shooters.",
       "tags": ["puzzle", "sandbox", "co-op"],
       "highlights": [
-        "Regular favorites include Terraria, Portal, and Minecraft—games that reward curiosity, experimentation, and problem-solving.",
-        "Also plays Valorant on occasion, but generally gravitates toward puzzle-forward experiences over FPS-heavy sessions.",
-        "Enjoys games that double as creative outlets: building worlds, routing through mechanics, and sharing progress with friends."
+        "I return often to Terraria, Portal, and Minecraft - games that reward curiosity, experimentation, and thoughtful problem-solving.",
+        "I play Valorant occasionally, but I generally prefer puzzle-focused experiences over extended FPS sessions.",
+        "I especially value games that serve as creative outlets: building worlds, working through mechanics, and sharing progress with friends."
       ]
     },
     {
       "slug": "sky-club",
       "title": "Sky Club · President",
-      "summary": "Leading Ohio State's Sky Club means planning outings and creative gatherings that help members unwind, connect, and try something new together.",
+      "summary": "As president of Ohio State's Sky Club, I plan outings and creative gatherings that give members space to unwind, connect, and try something new together.",
       "tags": ["leadership", "outdoors", "wellness", "creative workshops"],
       "highlights": [
-        "Organizes club hikes and outdoor trips—handling logistics, routes, and turnout so members can explore trails as a group.",
-        "Hosts paint sessions, crochet circles, yoga, meditation, origami, dance, singing, and picnic-style meetups throughout the semester.",
-        "Focuses on inclusive, low-pressure events where people can show up, learn a skill, or simply enjoy time away from coursework."
+        "I organize hikes and outdoor trips, handling routes, logistics, and coordination so members can explore trails together.",
+        "Throughout the semester, we host paint sessions, crochet circles, yoga, meditation, origami, dance, singing, and picnic-style meetups.",
+        "I aim to keep events inclusive and approachable—members can learn a skill, participate casually, or simply take a break from coursework."
       ],
       "links": [
         {

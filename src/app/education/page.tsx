@@ -24,14 +24,6 @@ export default function EducationPage() {
         <h1 className="text-balance text-3xl font-semibold tracking-tight md:text-4xl">
           Education & academic signals
         </h1>
-        <p className="max-w-2xl text-base text-muted">
-          Backed by{" "}
-          <code className="rounded-md bg-violet-soft px-1.5 py-0.5 text-sm text-foreground">
-            content/education.json
-          </code>
-          . Keep this synced with transcripts, advisors, honors, scholarships, and standout
-          projects.
-        </p>
       </header>
 
       <div className="grid gap-5">

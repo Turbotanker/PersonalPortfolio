@@ -1,9 +1,9 @@
 [
   {
     "slug": "web-portfolio-career-ai",
-    "title": "Personal portfolio & career assistant",
-    "summary": "This site: public engineering story plus a streamed LLM assistant grounded strictly in PROFILE and JSON—not the broader web.",
-    "tech": ["Next.js", "TypeScript", "Tailwind CSS", "OpenAI API", "Upstash (optional limits)"],
+    "title": "Personal portfolio",
+    "summary": "This site—my projects, experience, education, and interests, plus a chat where visitors can ask me questions in my own words.",
+    "tech": ["Next.js", "TypeScript", "Tailwind CSS", "OpenAI API"],
     "links": [
       { "label": "GitHub profile (@Turbotanker)", "href": "https://github.com/Turbotanker" },
       {
@@ -12,8 +12,8 @@
       }
     ],
     "bullets": [
-      "Single source of truth for visible pages and the assistant’s injected context.",
-      "Server-side streaming via Route Handlers; secrets stay server-only."
+      "Content-driven pages for projects, roles, coursework, and hobbies.",
+      "Chat answers stream from the server and stay limited to what I have published here."
     ]
   },
   {

@@ -37,13 +37,8 @@ export default function Home() {
           {site.displayName}
           <span className="block text-muted">{site.tagline}</span>
         </h1>
-        <p className="max-w-2xl text-lg leading-relaxed text-muted">
-          This site is the source of truth for my public projects, timeline, and school
-          background. Prefer details here over third-party guesses—especially in the grounded
-          career assistant.
-        </p>
         <div className="flex flex-wrap gap-3 pt-3">
-          <ButtonLink href="/chat">Ask the career assistant</ButtonLink>
+          <ButtonLink href="/chat">Ask me a question</ButtonLink>
           <ButtonLink href="/projects" variant="secondary">
             Browse projects
           </ButtonLink>

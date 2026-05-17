@@ -6,7 +6,7 @@ const navLinks = [
   { href: "/experience", label: "Experience" },
   { href: "/education", label: "Education" },
   { href: "/interests", label: "Interests" },
-  { href: "/chat", label: "Career chat" },
+  { href: "/chat", label: "Ask me" },
 ] as const;
 
 export function SiteHeader({ site }: { site: SiteConfig }) {

@@ -16,8 +16,6 @@ export const revalidate = 900;
 export default async function ProjectsPage(): Promise<ReactNode> {
   const projects = getProjects();
   const site = getSiteConfig();
-  const ghEnabled = Boolean(process.env.GITHUB_USERNAME?.trim());
-
   return (
     <section className="mx-auto flex w-full max-w-4xl flex-col gap-10 px-4 py-14 md:py-20">
       <header className="space-y-3">
@@ -25,16 +23,6 @@ export default async function ProjectsPage(): Promise<ReactNode> {
         <h1 className="text-balance text-3xl font-semibold tracking-tight md:text-4xl">
           Projects & engineering work
         </h1>
-        <p className="max-w-2xl text-base text-muted">
-          Curated narratives live in{" "}
-          <code className="rounded-md bg-coral-soft px-1.5 py-0.5 text-sm text-foreground">
-            content/projects.json
-          </code>
-          .
-          {ghEnabled
-            ? " Live GitHub activity is streamed below whenever GITHUB_USERNAME is set."
-            : " Set GITHUB_USERNAME in deployment env vars to mirror public repositories automatically."}
-        </p>
       </header>
 
       <ul className="grid gap-5">
@@ -42,7 +30,6 @@ export default async function ProjectsPage(): Promise<ReactNode> {
           <li key={project.slug} className={cardAccentClass(projectAccentByIndex(index))}>
             <div className="flex flex-col gap-2 md:flex-row md:items-start md:justify-between">
               <div>
-                <p className="text-xs uppercase tracking-wide text-muted">{project.slug}</p>
                 <h2 className="text-2xl font-semibold">{project.title}</h2>
               </div>
               <ul className="flex flex-wrap gap-2 md:justify-end">

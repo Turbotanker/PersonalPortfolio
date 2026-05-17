@@ -8,12 +8,16 @@ type VisibleMessage = {
 };
 
 const starterPrompts = [
-  "Summarize internships and timelines.",
-  "What technologies show up repeatedly on this site?",
-  "How did education reinforce project work?",
+  "Summarize my internships and timelines.",
+  "What technologies show up repeatedly on my site?",
+  "How did my education connect to my projects?",
 ] as const;
 
-export function CareerChat() {
+type CareerChatProps = {
+  displayName: string;
+};
+
+export function CareerChat({ displayName }: CareerChatProps) {
   const [thread, setThread] = useState<VisibleMessage[]>([]);
   const [draft, setDraft] = useState("");
   const [busy, setBusy] = useState(false);
@@ -68,7 +72,7 @@ export function CareerChat() {
       }
     } catch (err) {
       const message =
-        err instanceof Error ? err.message : "Unexpected error while contacting the assistant.";
+        err instanceof Error ? err.message : "Something went wrong. Please try again.";
       setError(message);
       setThread(rollbackSnapshot);
     } finally {
@@ -88,11 +92,6 @@ export function CareerChat() {
 
   return (
     <div className="space-y-8">
-      <div className="panel-coral">
-        Ask questions strictly about what appears in PROFILE.md plus the JSON manifests this site renders.
-        The assistant refuses to hallucinate unpublished employer details—but always cross-check narrative pages.
-      </div>
-
       <div className="space-y-3">
         <p className="text-xs font-semibold uppercase tracking-[0.2em] text-muted">Try a prompt</p>
         <div className="flex flex-wrap gap-2">
@@ -113,7 +112,7 @@ export function CareerChat() {
       <div className="space-y-4">
         {thread.length === 0 ? (
           <p className="text-sm italic text-muted">
-            No transcripts yet — pick a starter question or compose your own.
+            No messages yet—pick a prompt above or write your own.
           </p>
         ) : null}
 
@@ -135,7 +134,7 @@ export function CareerChat() {
                 }`}
               >
                 <p className="text-[10px] font-semibold uppercase tracking-[0.3em] text-opacity-70">
-                  {message.role === "user" ? "Visitor" : "Assistant"}
+                  {message.role === "user" ? "Visitor" : displayName}
                 </p>
                 {awaitingFirstToken ? (
                   <div className="mt-3 space-y-2">
@@ -168,7 +167,7 @@ export function CareerChat() {
           value={draft}
           onChange={(event) => setDraft(event.target.value)}
           disabled={busy}
-          placeholder="Skills, timelines, tooling, internships, coursework—anything documented on-site."
+          placeholder="Ask about my projects, experience, education, or interests…"
           className="w-full rounded-2xl border-2 border-violet/20 bg-card px-4 py-3 text-sm text-foreground shadow-inner outline-none transition focus:border-coral disabled:cursor-not-allowed disabled:opacity-60"
         />
         <div className="flex flex-wrap items-center gap-3">
