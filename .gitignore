@@ -41,3 +41,11 @@ yarn-error.log*
 next-env.d.ts
 
 _resume_extract.txt
+
+# Local AI / editor tooling (not needed to build or run the site)
+CLAUDE.md
+AGENTS.md
+.cursor/
+
+# Optional local notes
+*.local.md

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { getSiteConfig } from "@/lib/content";
@@ -31,17 +32,36 @@ export default function Home() {
 
   return (
     <div className="mx-auto flex w-full max-w-4xl flex-col gap-12 px-4 py-16 md:gap-16 md:py-24">
-      <section className="space-y-5">
-        <p className="text-sm uppercase tracking-[0.2em] text-muted">Portfolio</p>
-        <h1 className="text-balance text-4xl font-semibold leading-tight tracking-tight md:text-5xl">
-          {site.displayName}
-          <span className="block text-muted">{site.tagline}</span>
-        </h1>
-        <div className="flex flex-wrap gap-3 pt-3">
-          <ButtonLink href="/chat">Ask me a question</ButtonLink>
-          <ButtonLink href="/projects" variant="secondary">
-            Browse projects
-          </ButtonLink>
+      <section className="flex flex-col items-center gap-8 md:flex-row md:items-start md:gap-10">
+        <div className="relative mx-auto w-full max-w-[240px] shrink-0 sm:max-w-[280px] md:mx-0">
+          <div
+            className="absolute -inset-1 rounded-[1.75rem] bg-gradient-to-br from-coral/40 via-amber/30 to-violet/40"
+            aria-hidden
+          />
+          <div className="relative aspect-[4/5] overflow-hidden rounded-3xl border-2 border-card bg-card shadow-md">
+            <Image
+              src="/profile.png"
+              alt={`${site.displayName} — professional headshot`}
+              fill
+              priority
+              sizes="(max-width: 768px) 240px, 280px"
+              className="object-cover object-top"
+            />
+          </div>
+        </div>
+
+        <div className="min-w-0 flex-1 space-y-5 text-center md:text-left">
+          <p className="text-sm uppercase tracking-[0.2em] text-muted">Portfolio</p>
+          <h1 className="text-balance text-4xl font-semibold leading-tight tracking-tight md:text-5xl">
+            {site.displayName}
+            <span className="block text-muted">{site.tagline}</span>
+          </h1>
+          <div className="flex flex-wrap justify-center gap-3 pt-3 md:justify-start">
+            <ButtonLink href="/chat">Ask me a question</ButtonLink>
+            <ButtonLink href="/projects" variant="secondary">
+              Browse projects
+            </ButtonLink>
+          </div>
         </div>
       </section>
 
