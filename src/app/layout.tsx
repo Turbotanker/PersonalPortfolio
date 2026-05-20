@@ -4,6 +4,7 @@ import "./globals.css";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { getSiteConfig } from "@/lib/content";
+import { Analytics } from "@vercel/analytics/next";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -44,6 +45,7 @@ export default async function RootLayout({
         <SiteHeader site={site} />
         <main className="flex-1">{children}</main>
         <SiteFooter site={site} />
+        <Analytics />
       </body>
     </html>
   );
