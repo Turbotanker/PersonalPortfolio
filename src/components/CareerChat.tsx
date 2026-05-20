@@ -1,6 +1,7 @@
 "use client";
 
 import { FormEvent, useState } from "react";
+import { ChatMessageContent } from "@/components/ChatMessageContent";
 
 type VisibleMessage = {
   role: "user" | "assistant";
@@ -142,7 +143,7 @@ export function CareerChat({ displayName }: CareerChatProps) {
                     <div className="h-3 w-2/3 animate-pulse rounded-full bg-zinc-100 dark:bg-white/15" />
                   </div>
                 ) : (
-                  <p className="mt-2 whitespace-pre-wrap">{message.content}</p>
+                  <ChatMessageContent role={message.role} content={message.content} />
                 )}
               </div>
             </article>
