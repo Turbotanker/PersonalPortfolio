@@ -20,9 +20,14 @@ export default async function ProjectsPage(): Promise<ReactNode> {
     <section className="mx-auto flex w-full max-w-4xl flex-col gap-10 px-4 py-14 md:py-20">
       <header className="space-y-3">
         <p className="text-sm uppercase tracking-[0.2em] text-muted">{site.displayName}</p>
-        <h1 className="text-balance text-3xl font-semibold tracking-tight md:text-4xl">
-          Projects & engineering work
-        </h1>
+        <div className="flex flex-wrap items-center justify-between gap-4">
+          <h1 className="text-balance text-3xl font-semibold tracking-tight md:text-4xl">
+            Projects & engineering work
+          </h1>
+          <ButtonAnchor href="https://github.com/Turbotanker" target="_blank" rel="noreferrer" variant="secondary">
+            GitHub profile (@Turbotanker)
+          </ButtonAnchor>
+        </div>
       </header>
 
       <ul className="grid gap-5">

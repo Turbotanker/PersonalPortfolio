@@ -4,13 +4,7 @@
     "title": "Web portfolio with AI integration",
     "summary": "This site—content-driven pages for my projects, experience, education, security research, and interests, plus an AI-integrated chat assistant that answers visitor questions grounded strictly in what I've published here.",
     "tech": ["Next.js", "TypeScript", "Tailwind CSS", "OpenAI API"],
-    "links": [
-      { "label": "GitHub profile (@Turbotanker)", "href": "https://github.com/Turbotanker" },
-      {
-        "label": "Component portfolio repo",
-        "href": "https://github.com/Turbotanker/MyComponentPortfolioProject"
-      }
-    ],
+    "links": [{ "label": "Source", "href": "https://github.com/Turbotanker/PersonalPortfolio" }],
     "bullets": [
       "Content-driven pages for projects, roles, coursework, security research, and hobbies.",
       "Integrated an OpenAI-powered chat assistant that streams grounded answers from structured content and a career profile, refusing to invent facts outside published sources.",
