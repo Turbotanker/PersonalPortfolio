@@ -1,9 +1,10 @@
-export type Accent = "coral" | "amber" | "violet";
+export type Accent = "coral" | "amber" | "violet" | "security";
 
 export const homeCardAccents: Record<string, Accent> = {
   "/projects": "coral",
   "/experience": "amber",
   "/education": "violet",
+  "/security-research": "security",
   "/interests": "coral",
 };
 
@@ -12,6 +13,7 @@ export function cardAccentClass(accent: Accent): string {
     coral: "card-accent card-accent-coral",
     amber: "card-accent card-accent-amber",
     violet: "card-accent card-accent-violet",
+    security: "card-accent card-accent-security",
   };
   return map[accent];
 }
@@ -27,4 +29,8 @@ export function experienceDotClass(index: number): string {
 
 export function experienceBulletClass(index: number): string {
   return index % 2 === 0 ? "bullet-coral" : "bullet-amber";
+}
+
+export function securityBulletClass(index: number): string {
+  return index % 2 === 0 ? "bullet-security" : "bullet-amber";
 }

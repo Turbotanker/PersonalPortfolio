@@ -27,7 +27,11 @@ export default async function ProjectsPage(): Promise<ReactNode> {
 
       <ul className="grid gap-5">
         {projects.map((project, index) => (
-          <li key={project.slug} className={cardAccentClass(projectAccentByIndex(index))}>
+          <li
+            key={project.slug}
+            id={project.slug}
+            className={`scroll-mt-24 ${cardAccentClass(projectAccentByIndex(index))}`}
+          >
             <div className="flex flex-col gap-2 md:flex-row md:items-start md:justify-between">
               <div>
                 <h2 className="text-2xl font-semibold">{project.title}</h2>

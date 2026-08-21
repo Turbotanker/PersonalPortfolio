@@ -5,6 +5,7 @@ const navLinks = [
   { href: "/projects", label: "Projects" },
   { href: "/experience", label: "Experience" },
   { href: "/education", label: "Education" },
+  { href: "/security-research", label: "Security Research" },
   { href: "/interests", label: "Interests" },
   { href: "/chat", label: "Ask me" },
 ] as const;

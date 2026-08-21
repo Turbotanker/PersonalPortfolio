@@ -6,9 +6,9 @@
     "start": "2026-05",
     "end": "2026-08",
     "bullets": [
-      "Configured and customized Odoo ERP modules, including workflows, permissions, and secure backend settings.",
-      "Analyzed and updated Odoo source code to support automation, access control, and client-specific requirements.",
-      "Supported ERP demos, troubleshooting, and secure business system rollouts for prospective clients."
+      "Audited user roles and permissions across Odoo ERP modules, identifying and remediating over-privileged access.",
+      "Managed credentials and secrets, including environment variables and API keys, across client Odoo environments.",
+      "Ran security checklist reviews prior to client deployments, supporting secure ERP demos for enterprise clients."
     ]
   },
   {

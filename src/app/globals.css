@@ -11,6 +11,8 @@
   --amber-soft: #fef3c7;
   --violet: #7c3aed;
   --violet-soft: #ede9fe;
+  --security: #059669;
+  --security-soft: #d1fae5;
 }
 
 @theme inline {
@@ -24,6 +26,8 @@
   --color-amber-soft: var(--amber-soft);
   --color-violet: var(--violet);
   --color-violet-soft: var(--violet-soft);
+  --color-security: var(--security);
+  --color-security-soft: var(--security-soft);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
@@ -40,6 +44,8 @@
     --amber-soft: #3d2e14;
     --violet: #a78bfa;
     --violet-soft: #2e2547;
+    --security: #34d399;
+    --security-soft: #113328;
   }
 }
 
@@ -82,6 +88,10 @@ body {
   @apply border-violet/25 bg-gradient-to-br from-violet-soft/80 to-card dark:from-violet-soft/40 dark:to-card;
 }
 
+.card-accent-security {
+  @apply border-security/25 bg-gradient-to-br from-security-soft/80 to-card dark:from-security-soft/40 dark:to-card;
+}
+
 /* Timeline */
 .timeline-rail {
   @apply relative space-y-8 border-l-2 border-dashed border-amber/50 pl-6 dark:border-amber/35;
@@ -105,6 +115,18 @@ body {
 
 .bullet-violet {
   @apply text-violet;
+}
+
+.bullet-security {
+  @apply mt-2 h-2 w-2 flex-none rounded-full bg-security;
+}
+
+.badge-security {
+  @apply inline-flex items-center gap-1.5 rounded-full border border-security/30 bg-security-soft/80 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-security dark:bg-security-soft/40;
+}
+
+.badge-security-pending {
+  @apply inline-flex items-center gap-1.5 rounded-full border border-amber/30 bg-amber-soft/80 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-amber dark:bg-amber-soft/30;
 }
 
 /* Panels (chat / GitHub) */

@@ -1,4 +1,4 @@
-import type { Education, Experience, Interest, Project } from "./content";
+import type { Education, Experience, Interest, Project, SecurityResearchContent } from "./content";
 
 /** Compact text injected into assistant system prompt beside PROFILE.md */
 export function summarizeStructuredSections(
@@ -6,6 +6,7 @@ export function summarizeStructuredSections(
   experience: Experience[],
   education: Education[],
   interests: Interest[],
+  securityResearch?: SecurityResearchContent,
   maxChars = 16_000,
 ): string {
   const lines: string[] = [];
@@ -40,6 +41,21 @@ export function summarizeStructuredSections(
     if (i.links?.length) {
       lines.push(`  Links: ${i.links.map((l) => l.href).join(", ")}`);
     }
+  }
+
+  if (securityResearch) {
+    lines.push("", "# Security research & certifications snapshot");
+    lines.push(`- ${securityResearch.intro}`);
+    for (const cert of securityResearch.certifications) {
+      lines.push(
+        `  • Certification: ${cert.name}${cert.issuer ? ` (${cert.issuer})` : ""} — ${cert.status}${cert.period ? `, ${cert.period}` : ""}`,
+      );
+      if (cert.note) lines.push(`    ${cert.note}`);
+    }
+    lines.push(`  Focus: ${securityResearch.focus.title} (${securityResearch.focus.period})`);
+    for (const b of securityResearch.focus.bullets) lines.push(`  • ${b}`);
+    lines.push(`  Toolkit: ${securityResearch.toolkit.join(", ")}`);
+    for (const r of securityResearch.relatedWork) lines.push(`  • Related: ${r.label} — ${r.description}`);
   }
 
   const text = lines.join("\n");

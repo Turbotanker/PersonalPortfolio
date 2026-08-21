@@ -56,6 +56,34 @@ export type SiteConfig = {
   contactLinks: { label: string; href: string }[];
 };
 
+export type Certification = {
+  name: string;
+  issuer?: string;
+  status: "earned" | "in-progress";
+  period?: string;
+  note?: string;
+};
+
+export type SecurityResearchFocus = {
+  title: string;
+  period: string;
+  bullets: string[];
+};
+
+export type SecurityResearchLink = {
+  label: string;
+  description: string;
+  href: string;
+};
+
+export type SecurityResearchContent = {
+  intro: string;
+  certifications: Certification[];
+  focus: SecurityResearchFocus;
+  toolkit: string[];
+  relatedWork: SecurityResearchLink[];
+};
+
 function readJson<T>(filename: string): T {
   const full = path.join(contentRoot, filename);
   const raw = fs.readFileSync(full, "utf8");
@@ -80,6 +108,10 @@ export function getInterests(): InterestsContent {
 
 export function getSiteConfig(): SiteConfig {
   return readJson<SiteConfig>("site.json");
+}
+
+export function getSecurityResearch(): SecurityResearchContent {
+  return readJson<SecurityResearchContent>("security-research.json");
 }
 
 export function getProfileMarkdown(limitChars = 32_000): string {

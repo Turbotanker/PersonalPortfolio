@@ -1,0 +1,45 @@
+{
+  "intro": "Independent, self-directed security work alongside my internships and coursework — centered on auditing AI-powered applications and backed by a CompTIA Security+ certification.",
+  "certifications": [
+    {
+      "name": "CompTIA Security+",
+      "issuer": "CompTIA",
+      "status": "earned",
+      "period": "2026",
+      "note": "Vendor-neutral certification covering threat management, cryptography, identity and access management, and risk assessment."
+    }
+  ],
+  "focus": {
+    "title": "AI Application Security Auditing",
+    "period": "Jun 2026 – Present",
+    "bullets": [
+      "Identified and remediated exposed API keys and missing authentication checks across AI-powered applications.",
+      "Uncovered prompt injection and unvalidated-input vulnerabilities in emerging AI apps that lack dedicated security teams.",
+      "Sharpened offensive security skills through TryHackMe web and reverse-engineering challenges alongside Security+ study."
+    ]
+  },
+  "toolkit": [
+    "Wireshark",
+    "Nmap",
+    "Metasploit",
+    "OWASP ZAP",
+    "REMnux",
+    "YARA",
+    "TCP/IP & TLS",
+    "RBAC",
+    "Vulnerability Scanning",
+    "Secure Coding"
+  ],
+  "relatedWork": [
+    {
+      "label": "Malware Analysis Sandbox",
+      "description": "Isolated REMnux/VirtualBox lab with syscall + network telemetry and IOC-focused reporting workflows.",
+      "href": "/projects#malware-analysis-sandbox"
+    },
+    {
+      "label": "Systems Security & Software Engineering Intern — e-Business Solutions Inc.",
+      "description": "Audited Odoo ERP roles and permissions, managed credentials and secrets, and ran security checklist reviews before client deployments.",
+      "href": "/experience"
+    }
+  ]
+}

@@ -21,6 +21,11 @@ const cards = [
     href: "/education",
   },
   {
+    title: "Security Research",
+    description: "Independent AI application security research and CompTIA Security+.",
+    href: "/security-research",
+  },
+  {
     title: "Interests",
     description: "Guitar, doodle art, and the hobbies that shape how I recharge.",
     href: "/interests",
@@ -65,7 +70,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <section className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {cards.map((card) => {
           const accent = homeCardAccents[card.href];
           return (

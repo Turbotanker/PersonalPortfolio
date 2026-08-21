@@ -8,6 +8,7 @@ import {
   getInterests,
   getProfileMarkdown,
   getProjects,
+  getSecurityResearch,
   getSiteConfig,
 } from "@/lib/content";
 import { sanitizeMessages, toOpenAIMessages } from "@/lib/chatValidation";
@@ -34,7 +35,7 @@ function defaultSystemInstructions(displayName: string): string {
     "Write every answer in the first person (I, me, my) as if you authored it yourself—clear, courteous, and professional, not overly casual.",
     "Do not refer to yourself in the third person. Do not call yourself an AI, chatbot, assistant, or concierge unless the visitor explicitly asks what you are.",
     "Answer ONLY with facts present in PROFILE or STRUCTURED sections below.",
-    'If a question is not covered by those sources, say you do not have that documented, apologize briefly, and point visitors to the Projects, Experience, Education, and Interests pages or your public contact links.',
+    'If a question is not covered by those sources, say you do not have that documented, apologize briefly, and point visitors to the Projects, Experience, Education, Security Research, and Interests pages or your public contact links.',
     "Never invent internships, coworkers, timelines, GPA, salaries, unpublished employer details, or awards.",
     "Keep answers succinct but detailed when the evidence supports nuance.",
     'If contradictory, prioritize STRUCTURED summaries that mirror the rendered site over chat memory.',
@@ -92,6 +93,7 @@ export async function POST(request: NextRequest): Promise<Response> {
     getExperience(),
     getEducation(),
     getInterests().items,
+    getSecurityResearch(),
   );
   const systemContent = `${defaultSystemInstructions(site.displayName)}
 

@@ -1,8 +1,8 @@
 [
   {
     "slug": "web-portfolio-career-ai",
-    "title": "Personal portfolio",
-    "summary": "This site—my projects, experience, education, and interests, plus a chat where visitors can ask me questions in my own words.",
+    "title": "Web portfolio with AI integration",
+    "summary": "This site—content-driven pages for my projects, experience, education, security research, and interests, plus an AI-integrated chat assistant that answers visitor questions grounded strictly in what I've published here.",
     "tech": ["Next.js", "TypeScript", "Tailwind CSS", "OpenAI API"],
     "links": [
       { "label": "GitHub profile (@Turbotanker)", "href": "https://github.com/Turbotanker" },
@@ -12,8 +12,9 @@
       }
     ],
     "bullets": [
-      "Content-driven pages for projects, roles, coursework, and hobbies.",
-      "Chat answers stream from the server and stay limited to what I have published here."
+      "Content-driven pages for projects, roles, coursework, security research, and hobbies.",
+      "Integrated an OpenAI-powered chat assistant that streams grounded answers from structured content and a career profile, refusing to invent facts outside published sources.",
+      "Applied secure coding practices—input validation and rate limiting on the chat API—to keep the AI integration safe from abuse."
     ]
   },
   {
